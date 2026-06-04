@@ -1,0 +1,71 @@
+{
+    "courses": [
+        {
+            "id" : 1,
+            "title" : "Guiter fundamental",
+            "slug" : "guiter-fundamental",
+            "description" : "Learn the basic of playing guitar with our compersion beginner s courses ",
+            "price" : 99.99,
+            "instructor": "John  Deo",
+            "inFeatured" : true,
+            "image": "/courses/guitar.jpg"
+
+        },
+           {
+            "id" : 2,
+            "title" : "Advanced Vocal Techiques",
+            "slug" : "guiter-fundamental",
+            "description" : "Enhance your singing with advanced vocal techniques for intermediate to advanced learners ",
+            "price" : 99.99,
+            "instructor": "John  Deo",
+            "inFeatured" : true,
+            "image": "/courses/advanced.jpg"
+
+        },
+           {
+            "id" : 3,
+            "title" : "Music Production Fundamentals",
+            "slug" : "guiter-fundamental",
+            "description" : "Dive into music production with this introductory course on the basic of sound engineering and mixing ",
+            "price" : 99.99,
+            "instructor": "John  Deo",
+            "inFeatured" : true,
+            "image": "/courses/music.jpg"
+
+        },
+           {
+            "id" : 4,
+            "title" : "Electronic Music Production",
+            "slug" : "guiter-fundamental",
+            "description" : "Create compelling electronic music with our courses designed for beginners to advanced users ",
+            "price" : 99.99,
+            "instructor": "John  Deo",
+            "inFeatured" : true,
+            "image": "/courses/electronic.jpg"
+
+        },
+           {
+            "id" : 5,
+            "title" : "Blues Guiter Techniques",
+            "slug" : "guiter-fundamental",
+            "description" : "Discover the techniques of blues guitar to add soul and depth to your playing  ",
+            "price" : 99.99,
+            "instructor": "John  Deo",
+            "inFeatured" : true,
+            "image": "/courses/Blues.jpg"
+
+        },
+        {
+            "id" : 6,
+            "title" : "Piano for beginners",
+            "slug" : "guiter-fundamental",
+            "description" : "Discover the techniques of blues guitar to add soul and depth to your playing  ",
+            "price" : 99.99,
+            "instructor": "John  Deo",
+            "inFeatured" : true,
+            "image": "/courses/piano.jpg"
+
+        }
+
+    ]
+}
